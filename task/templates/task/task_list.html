@@ -1,0 +1,10 @@
+{% extends 'task/base.html' %}
+
+{% block content %}
+<h2>MY Task</h2>
+
+{% for task in tasks %}
+   {{task.title}}
+{% endfor %}
+
+{% endblock content %}
